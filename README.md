@@ -2,7 +2,9 @@
 
 A clickable prototype of an internal operations tool for handling UK investment transfers in and out (ISA, GIA and SIPP) on behalf of several client platforms.
 
-Open `index.html` in a browser. There is no build step or server. All platforms, providers, investors and results are made up, and changes are kept only in your browser.
+**Live version:** https://jcjf-source.github.io/transfer-desk-prototype/ (once GitHub Pages is switched on, see below)
+
+Or download the repo and open `index.html` in a browser. There is no build step or server. All platforms, providers, investors and results are made up, and changes are kept only in your browser.
 
 ## What to try
 
@@ -18,3 +20,7 @@ This is for testing the process, not for real cases. It has no login, server, da
 ## Test
 
 With [Playwright](https://playwright.dev) and its Chromium browser installed, run `node tests/smoke.js`. It prints `ok` or `FAIL` for each check.
+
+## GitHub Pages
+
+In **Settings → Pages**, under **Build and deployment**, set **Source** to **Deploy from a branch**, choose `main` and `/ (root)`, then **Save**. After that, every push to `main` updates the live version.
