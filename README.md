@@ -6,6 +6,8 @@ A clickable prototype of an internal operations tool for handling UK investment 
 
 Or download the repo and open `index.html` in a browser. There is no build step or server. All platforms, providers, investors and results are made up, and changes are kept only in your browser.
 
+The [plan](docs/PLAN.md) covers the design, the rules researched, the build order and open questions.
+
 ## What to try
 
 - **Request 1042:** one request whose ISA, GIA and SIPP move at different speeds.
